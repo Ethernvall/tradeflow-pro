@@ -1,0 +1,49 @@
+Build me a world class professional trading journal web app with the following specifications:
+
+DESIGN REQUIREMENTS:
+- Ultra premium dark UI with deep navy/charcoal backgrounds (#0a0f1e, #111827)
+- Neon accent colors: electric blue (#00d4ff), emerald green (#00ff88) for profits, red (#ff4757) for losses
+- Glassmorphism cards with frosted glass effect, subtle borders and backdrop blur
+- Smooth animations and micro-interactions on every element
+- Gradient text headings that glow
+- Custom scrollbars styled to match the theme
+- Floating particle background animation
+- Everything should feel like a Bloomberg Terminal meets Apple design
+
+DASHBOARD (main page):
+- Large hero stats bar at top showing: Total P&L, Win Rate %, Total Trades, Best Trade, Worst Trade all with animated number counters
+- Beautiful equity curve chart showing account growth over time with gradient fill
+- Win/Loss donut chart with glow effects
+- Monthly P&L bar chart with green/red bars
+- Best performing instruments leaderboard with mini sparklines
+- Recent trades feed with smooth slide-in animations
+
+TRADE LOGGING:
+- Sleek modal popup to add new trades with fields: Symbol, Date, Direction (Long/Short toggle), Entry Price, Exit Price, Position Size, Strategy used, Notes, Screenshot upload
+- Auto-calculates P&L, R:R ratio, and percentage gain instantly as you type
+- Color coded green glow for winning trades, red glow for losing trades
+
+TRADE HISTORY TABLE:
+- Sortable and filterable professional data table
+- Each row has subtle hover animations
+- Color coded P&L column
+- Quick action buttons to edit or delete
+
+ANALYTICS PAGE:
+- Heatmap calendar showing daily P&L like GitHub contribution graph
+- Best time of day to trade chart
+- Strategy performance breakdown
+- Consecutive wins/losses streak tracker
+- Average winner vs average loser comparison chart
+
+EXTRA PREMIUM TOUCHES:
+- Smooth page transitions
+- Loading skeleton screens
+- Toast notifications for actions
+- Confetti animation when adding a winning trade
+- Sound feedback option
+- Dark mode only no light mode needed
+- Fully responsive for mobile too
+- All data saved to localStorage so nothing is lost on refresh
+
+Use HTML, CSS, JavaScript only, single file, no frameworks needed. Make it so beautiful that any professional trader would pay money for this.

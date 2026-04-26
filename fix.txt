@@ -1,0 +1,29 @@
+Please fix and enhance the existing trading-journal.html file with these specific changes:
+
+FIX 1 - BEST TRADING HOURS CHART:
+The time labels on the Best Trading Hours chart are overflowing outside the card boundary. Fix the chart so all time labels fit properly inside the card with no overflow. Make the chart responsive and contained within its parent card.
+
+FIX 2 - ADD NEW STRATEGIES TO DROPDOWN:
+Add these additional strategies to the strategy dropdown menu, keeping all existing ones and adding:
+- Fair Value Gap (FVG)
+- Order Block
+- Order Flow
+- Divergence
+- Liquidity Grab
+- Smart Money Concept (SMC)
+- Break of Structure (BOS)
+- Change of Character (CHOCH)
+- Supply and Demand
+- Support and Resistance
+- ICT Concepts
+- VWAP Strategy
+- Fibonacci Retracement
+- Elliott Wave
+- Price Action
+- Momentum
+- Gap and Go
+- Opening Range Breakout (ORB)
+- London Killzone
+- New York Killzone
+
+Do not change anything else in the file. Do not redesign anything. Only fix the chart overflow bug and add the new strategies to the existing dropdown. Keep all existing functionality, design and data intact.
